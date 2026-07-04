@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.pucetec.exam2.services.ParkingServiceTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-07-04T14:05:49" hostname="MSI" time="1.348">
+  <properties/>
+  <testcase name="exitVehicle should throw TicketAlreadyClosedException when ticket has exitTime()" classname="com.pucetec.exam2.services.ParkingServiceTest" time="0.712"/>
+  <testcase name="enterVehicle should throw ResourceNotFoundException when no spaces available unexpectedly()" classname="com.pucetec.exam2.services.ParkingServiceTest" time="0.508"/>
+  <testcase name="exitVehicle should throw ResourceNotFoundException when ticket does not exist()" classname="com.pucetec.exam2.services.ParkingServiceTest" time="0.014"/>
+  <testcase name="exitVehicle should successfully close ticket and free space()" classname="com.pucetec.exam2.services.ParkingServiceTest" time="0.03"/>
+  <testcase name="getAvailableSpaces should return mapped list of available spaces()" classname="com.pucetec.exam2.services.ParkingServiceTest" time="0.018"/>
+  <testcase name="enterVehicle should successfully create ticket and occupy space()" classname="com.pucetec.exam2.services.ParkingServiceTest" time="0.024"/>
+  <testcase name="enterVehicle should throw ParkingFullException when capacity is reached()" classname="com.pucetec.exam2.services.ParkingServiceTest" time="0.014"/>
+  <testcase name="enterVehicle should throw VehicleAlreadyParkedException when license plate has active ticket()" classname="com.pucetec.exam2.services.ParkingServiceTest" time="0.009"/>
+  <system-out><![CDATA[09:05:49.912 [Test worker] INFO com.pucetec.exam2.services.ParkingService -- Intentando registrar salida para el ticket ID: 1
+09:05:49.930 [Test worker] WARN com.pucetec.exam2.services.ParkingService -- El ticket ID 1 ya se encuentra cerrado
+09:05:50.498 [Test worker] INFO com.pucetec.exam2.services.ParkingService -- Intentando registrar entrada para el veh?culo: ABC-1234
+09:05:50.551 [Test worker] INFO com.pucetec.exam2.services.ParkingService -- Intentando registrar salida para el ticket ID: 1
+09:05:50.551 [Test worker] WARN com.pucetec.exam2.services.ParkingService -- Ticket ID 1 no encontrado
+09:05:50.577 [Test worker] INFO com.pucetec.exam2.services.ParkingService -- Intentando registrar salida para el ticket ID: 1
+09:05:50.581 [Test worker] INFO com.pucetec.exam2.services.ParkingService -- Salida registrada exitosamente para el ticket ID: 1
+09:05:50.599 [Test worker] INFO com.pucetec.exam2.services.ParkingService -- Consultando espacios disponibles
+09:05:50.630 [Test worker] INFO com.pucetec.exam2.services.ParkingService -- Intentando registrar entrada para el veh?culo: ABC-1234
+09:05:50.631 [Test worker] INFO com.pucetec.exam2.services.ParkingService -- Entrada registrada exitosamente. Ticket ID: 100, Espacio: A1
+09:05:50.650 [Test worker] INFO com.pucetec.exam2.services.ParkingService -- Intentando registrar entrada para el veh?culo: ABC-1234
+09:05:50.650 [Test worker] WARN com.pucetec.exam2.services.ParkingService -- El estacionamiento alcanz? su capacidad m?xima de 20
+09:05:50.660 [Test worker] INFO com.pucetec.exam2.services.ParkingService -- Intentando registrar entrada para el veh?culo: ABC-1234
+09:05:50.661 [Test worker] WARN com.pucetec.exam2.services.ParkingService -- El veh?culo ABC-1234 ya se encuentra en el estacionamiento
+]]></system-out>
+  <system-err><![CDATA[WARNING: A Java agent has been loaded dynamically (C:\Users\Gabo\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.14.16\4a451ee6484abac3a498df0f3b33ed00a6fced4d\byte-buddy-agent-1.14.16.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>

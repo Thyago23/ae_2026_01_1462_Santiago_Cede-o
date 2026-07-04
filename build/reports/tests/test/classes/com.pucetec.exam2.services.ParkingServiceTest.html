@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - ParkingServiceTest</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>ParkingServiceTest</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/com.pucetec.exam2.services.html">com.pucetec.exam2.services</a> &gt; ParkingServiceTest</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">8</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">1.329s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div id="tabs">
+<ul class="tabLinks">
+<li>
+<a href="#tab0">Tests</a>
+</li>
+<li>
+<a href="#tab1">Standard output</a>
+</li>
+<li>
+<a href="#tab2">Standard error</a>
+</li>
+</ul>
+<div id="tab0" class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="success">enterVehicle should successfully create ticket and occupy space()</td>
+<td class="success">0.024s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">enterVehicle should throw ParkingFullException when capacity is reached()</td>
+<td class="success">0.014s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">enterVehicle should throw ResourceNotFoundException when no spaces available unexpectedly()</td>
+<td class="success">0.508s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">enterVehicle should throw VehicleAlreadyParkedException when license plate has active ticket()</td>
+<td class="success">0.009s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">exitVehicle should successfully close ticket and free space()</td>
+<td class="success">0.030s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">exitVehicle should throw ResourceNotFoundException when ticket does not exist()</td>
+<td class="success">0.014s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">exitVehicle should throw TicketAlreadyClosedException when ticket has exitTime()</td>
+<td class="success">0.712s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">getAvailableSpaces should return mapped list of available spaces()</td>
+<td class="success">0.018s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div id="tab1" class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre>09:05:49.912 [Test worker] INFO com.pucetec.exam2.services.ParkingService -- Intentando registrar salida para el ticket ID: 1
+09:05:49.930 [Test worker] WARN com.pucetec.exam2.services.ParkingService -- El ticket ID 1 ya se encuentra cerrado
+09:05:50.498 [Test worker] INFO com.pucetec.exam2.services.ParkingService -- Intentando registrar entrada para el veh?culo: ABC-1234
+09:05:50.551 [Test worker] INFO com.pucetec.exam2.services.ParkingService -- Intentando registrar salida para el ticket ID: 1
+09:05:50.551 [Test worker] WARN com.pucetec.exam2.services.ParkingService -- Ticket ID 1 no encontrado
+09:05:50.577 [Test worker] INFO com.pucetec.exam2.services.ParkingService -- Intentando registrar salida para el ticket ID: 1
+09:05:50.581 [Test worker] INFO com.pucetec.exam2.services.ParkingService -- Salida registrada exitosamente para el ticket ID: 1
+09:05:50.599 [Test worker] INFO com.pucetec.exam2.services.ParkingService -- Consultando espacios disponibles
+09:05:50.630 [Test worker] INFO com.pucetec.exam2.services.ParkingService -- Intentando registrar entrada para el veh?culo: ABC-1234
+09:05:50.631 [Test worker] INFO com.pucetec.exam2.services.ParkingService -- Entrada registrada exitosamente. Ticket ID: 100, Espacio: A1
+09:05:50.650 [Test worker] INFO com.pucetec.exam2.services.ParkingService -- Intentando registrar entrada para el veh?culo: ABC-1234
+09:05:50.650 [Test worker] WARN com.pucetec.exam2.services.ParkingService -- El estacionamiento alcanz? su capacidad m?xima de 20
+09:05:50.660 [Test worker] INFO com.pucetec.exam2.services.ParkingService -- Intentando registrar entrada para el veh?culo: ABC-1234
+09:05:50.661 [Test worker] WARN com.pucetec.exam2.services.ParkingService -- El veh?culo ABC-1234 ya se encuentra en el estacionamiento
+</pre>
+</span>
+</div>
+<div id="tab2" class="tab">
+<h2>Standard error</h2>
+<span class="code">
+<pre>WARNING: A Java agent has been loaded dynamically (C:\Users\Gabo\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.14.16\4a451ee6484abac3a498df0f3b33ed00a6fced4d\byte-buddy-agent-1.14.16.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+</pre>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="http://www.gradle.org">Gradle 8.8</a> at 4 jul 2026 09:05:50</p>
+</div>
+</div>
+</body>
+</html>
